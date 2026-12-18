@@ -1,0 +1,136 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: "Space Grotesk", sans-serif;
+    min-height: 100vh;
+    background: #0b1628;
+    color: #ffffff;
+    margin: 0;
+}
+button, input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+header{
+    font-size: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+    margin-bottom: 20px; 
+}
+footer{
+    display: flex;
+    width: 90vw;
+    position: absolute;
+    bottom: 0;
+    align-items: center;
+    justify-content: center;
+}
+nav{
+    width: 90vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+nav a{
+    text-decoration: none;
+    color: #fff;
+}
+nav .notifications{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.about-btn {
+  border: 0;
+  border-radius: 24px;
+  padding: 9px 20px;
+  color: #fff;
+  background: #2868ed;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.about-btn:hover {
+  background: #4b83f5;
+}
+/* about section */
+.about-container {
+    width: 90vw;
+    margin: 45px auto;
+}
+.about-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.about-heading h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+    color: #fff;
+}
+
+.about-heading p {
+    font-size: 17px;
+    color: #a8b5c8;
+}
+
+.teams {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+.team-card {
+    background-color: #19232e;
+    border: 1px solid #344253;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    border-color: #2563eb;
+    transform: translateY(-5px);
+}
+.profile{
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #2563eb;
+    padding: 3px;
+}
+.profile img{
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.team-card h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.role {
+    display: inline-block;
+    color: #60a5fa;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.team-card p {
+    color: #a8b5c8;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    
+}
+
+
+/* Responsive */

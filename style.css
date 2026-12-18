@@ -1,0 +1,178 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: "Space Grotesk", sans-serif;
+    min-height: 100vh;
+    background: #0b1628;
+    color: #ffffff;
+    margin: 0;
+}
+button, input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+header{
+    font-size: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+    margin-bottom: 20px; 
+}
+footer{
+    display: flex;
+    width: 90vw;
+    position: absolute;
+    bottom: 0;
+    align-items: center;
+    justify-content: center;
+}
+nav{
+    width: 90vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+nav a{
+    text-decoration: none;
+    color: #fff;
+}
+nav .notifications{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.about-btn {
+  border: 0;
+  border-radius: 24px;
+  padding: 9px 20px;
+  color: #fff;
+  background: #2868ed;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.about-btn:hover {
+  background: #4b83f5;
+}
+
+/* hero-section */
+.hero-section{
+    width: 90vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+}
+.hero-section h1{
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+.hero-section p{
+    margin-top: 5px;
+}
+.hero-section .fa-magnifying-glass {
+    transform: scaleX(-1);
+}
+.hero-section .search-bar{
+    display: flex;
+    align-items: center;
+}
+.hero-section .search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(460px, 100%);
+  margin: 0 auto;
+  background: #1c293b;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  padding: 5px 6px 5px 15px;
+  border-radius: 30px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+.hero-section .search-bar input {
+  min-width: 0;
+  flex: 1;
+  background: transparent;
+  color: #fff;
+  border: 0;
+  outline: 0;
+  font-size: 18px;
+}
+.hero-section .search-icon {
+  color: #a9b6c8;
+  font-size: 22px;
+  transform: rotate(-20deg);
+}
+.search-bar input::placeholder {
+  color: #a6b2c3;
+}
+.search-submit {
+  border: 0;
+  border-radius: 24px;
+  padding: 9px 20px;
+  color: #fff;
+  background: #2868ed;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.search-submit:hover {
+  background: #4b83f5;
+}
+
+/* current-conditions */
+.current-conditions{
+    width: 90vw;
+    color: #fff;
+    margin: 50px auto;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    padding: 5px 6px 5px 15px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+    background: #19212a;
+    padding: 20px;
+}
+.current-condition-title{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+.current-condition-title h3{
+    font-weight: 400;
+    font-size: 15px;
+}
+.heading-icon {
+  font-size: 17px;
+}
+.sun-icon {
+  color: #ffd34d;
+}
+
+.weather-summary{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+.weather-card{
+    background: #0b1628;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    min-height: 66px;
+    border-radius: 10px;
+}
+.weather-card strong{
+    font-size: 30px;
+    line-height: 1.25;
+}
+
+
+
+/* do the responsive here */
