@@ -1,4 +1,4 @@
-<DOCTYPE html><
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -7,12 +7,13 @@
     <meta name="description" content="Stay informed about extreme weather conditions and safety alerts.">
 
     <title>Extreme Weather Alert</title>
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
         <!-- Logo and notification -->
+        <h1 class="logo">WeatherGuard</h1>
     </header>
 
     <main>
@@ -29,12 +30,22 @@
             <!-- Weather warning cards -->
         </section>
 
+        <section class="safety-tips">
+            <h2>Safety Tips</h2>
+            <ul id="safety-tips-list">
+                <li><strong>Heatwave:</strong> Drink plenty of water, stay indoors during the hottest hours, and check on elderly neighbours.</li>
+                <li><strong>Flood:</strong> Move to higher ground and never walk or drive through flood water.</li>
+                <li><strong>Storm:</strong> Stay indoors, keep away from windows, and unplug electrical devices.</li>
+                <li><strong>Drought:</strong> Save water, store drinking water safely, and protect livestock.</li>
+            </ul>
+        </section>
+
     </main>
 
-    <scrip src="/js"></scrip>
-
- 
     <footer>
-    <p>&copy; 2026 WeatherGuard. All rights reserved.</p>
-</footer>
+        <p>&copy; <span id="year">2026</span> WeatherGuard. All rights reserved.</p>
+    </footer>
+
+    <script src="js/app.js" defer></script>
 </body>
+</html>
