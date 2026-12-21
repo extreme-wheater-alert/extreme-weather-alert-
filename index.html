@@ -13,13 +13,29 @@
 
     <header>
         <!-- Logo and notification -->
-        <h1 class="logo">WeatherGuard</h1>
+        <h1 class="logo">⚠️ WeatherGuard</h1>
     </header>
 
     <main>
 
         <section class="hero">
             <!-- Heading and location search -->
+            <h2>Extreme Weather Alerts</h2>
+            <p>Search your area to see active warnings and what to do to stay safe.</p>
+
+            <form id="search-form" class="search-form" role="search">
+                <label for="area-search" class="visually-hidden">Search by area or event</label>
+                <input id="area-search" type="search" placeholder="Search area, e.g. Mogadishu or Flood" autocomplete="off">
+
+                <label for="severity-filter" class="visually-hidden">Filter by severity</label>
+                <select id="severity-filter">
+                    <option value="all">All severities</option>
+                    <option value="Extreme">Extreme</option>
+                    <option value="Severe">Severe</option>
+                    <option value="Moderate">Moderate</option>
+                    <option value="Minor">Minor</option>
+                </select>
+            </form>
         </section>
 
         <section class="current-conditions">
@@ -27,25 +43,29 @@
         </section>
 
         <section class="active-alerts">
-            <!-- Weather warning cards -->
+            <!-- Weather warning cards (filled by js/app.js) -->
+            <div class="section-header">
+                <h2>Active Alerts</h2>
+                <span id="alerts-summary" class="alerts-summary"></span>
+            </div>
+            <div id="alerts-list" class="alerts-list" aria-live="polite"></div>
         </section>
 
         <section class="safety-tips">
+            <!-- Safety tips (filled by js/app.js) -->
             <h2>Safety Tips</h2>
-            <ul id="safety-tips-list">
-                <li><strong>Heatwave:</strong> Drink plenty of water, stay indoors during the hottest hours, and check on elderly neighbours.</li>
-                <li><strong>Flood:</strong> Move to higher ground and never walk or drive through flood water.</li>
-                <li><strong>Storm:</strong> Stay indoors, keep away from windows, and unplug electrical devices.</li>
-                <li><strong>Drought:</strong> Save water, store drinking water safely, and protect livestock.</li>
-            </ul>
+            <div id="tip-tabs" class="tip-tabs" role="tablist"></div>
+            <div id="tip-panel" class="tip-panel" role="tabpanel"></div>
         </section>
 
     </main>
 
     <footer>
         <p>&copy; <span id="year">2026</span> WeatherGuard. All rights reserved.</p>
+        <p class="disclaimer">Sample data for learning. Always follow instructions from your local authorities.</p>
     </footer>
 
+    <script src="js/data.js" defer></script>
     <script src="js/app.js" defer></script>
 </body>
 </html>
