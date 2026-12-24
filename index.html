@@ -1,74 +1,168 @@
-<!DOCTYPE html>
-<html lang="en">
+<DOCTYPE html>
+    <html lang="en">
 
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="description" content="Stay informed about extreme weather conditions and safety alerts." />
 
-        <title>Extreme Weather Alert</title>
-        <link rel="stylesheet" href="style.css" />
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-            crossorigin="anonymous" referrerpolicy="no-referrer" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
-            rel="stylesheet" />
-    </head>
+    <title>Extreme Weather Alert</title>
 
-    <body>
-        <header>
-            <nav>
-                <!-- logo -->
-                <a href="./index.html">
-                    <i class="fa-solid fa-cloud"></i>
-                    WeatherGuard
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="./index.html">
+                <i class="fa-solid fa-cloud"></i>
+                WeatherGuard
+            </a>
+
+            <div class="notifications">
+                <a href="./index.html" id="notifications">
+                    <i class="fa-solid fa-bell"></i>
                 </a>
 
-                <!-- notifications and about us -->
-                <div class="notifications">
-                    <a href="./index.html" id="notifications"><i class="fa-solid fa-bell"></i></a>
-                    <a href="./about.html" class="about-btn"><i class="fa-solid fa-users"></i></a>
-                </div>
-            </nav>
-        </header>
-        <!-- main  -->
-        <main>
-            <!-- hero section -->
-            <section class="hero-section">
-                <h1>Stay safe, Stay informed.</h1>
-                <p>Real-time extreme weather alerts for your locations</p>
+                <a href="./about.html" class="about-btn">
+                    <i class="fa-solid fa-users"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
 
-                <form class="search-bar" id="searchForm">
-                    <span class="search-icon">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                    </span>
-                    <!-- <label class="search-only" for="locationInput" aria-hidden="true">Enter a city or postal code</label> -->
-                    <input id="locationInput" type="search" placeholder="Search city or postal code..." />
-                    <button class="search-submit" type="submit">Search</button>
-                </form>
-            </section>
-            <!-- current-conditions -->
-            <section class="current-conditions">
-                <div class="current-condition-title">
-                    <span class="heading-icon sun-icon">☀</span>
-                    <h3>Current Conditions</h3>
-                </div>
-                <div class="weather-summary">
-                    <div class="weather-card">
-                        <strong id="Temperature">72°F</strong> <span>Temperature</span>
-                    </div>
-                    <div class="weather-card">
-                        <strong id="humidity">45%</strong> <span>humidity</span>
-                    </div>
-                    <div class="weather-card">
-                        <strong id="windSpeed">12mph</strong> <span>Wind Speed</span>
-                    </div>
-                </div>
-            </section>
-        </main>
+    <main>
 
- 
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1>Stay safe, Stay informed.</h1>
+            <p>Real-time extreme weather alerts for your locations</p>
+
+            <form class="search-bar" id="search-form">
+
+                <span class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </span>
+
+                <input
+                    id="area-search"
+                    type="search"
+                    placeholder="Search city or affected area..."
+                >
+
+                <button class="search-submit" type="submit">
+                    Search
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Current Conditions -->
+        <section class="current-conditions">
+
+            <div class="current-condition-title">
+                <span class="heading-icon sun-icon">☀</span>
+                <h3>Current Conditions</h3>
+            </div>
+
+            <div class="weather-summary">
+
+                <div class="weather-card">
+                    <strong id="Temperature">72°F</strong>
+                    <span>Temperature</span>
+                </div>
+
+                <div class="weather-card">
+                    <strong id="humidity">45%</strong>
+                    <span>Humidity</span>
+                </div>
+
+                <div class="weather-card">
+                    <strong id="windSpeed">12mph</strong>
+                    <span>Wind Speed</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Active Alerts -->
+        <section class="current-conditions">
+
+            <div class="current-condition-title">
+                <span class="heading-icon">⚠️</span>
+                <h3>Active Weather Alerts</h3>
+            </div>
+
+            <div class="alert-toolbar">
+
+                <p id="alerts-summary">0 active alerts</p>
+
+                <div class="alert-filters">
+
+                    <label for="severity-filter">Severity:</label>
+
+                    <select id="severity-filter">
+                        <option value="all">All Severities</option>
+                        <option value="Extreme">Extreme</option>
+                        <option value="Severe">Severe</option>
+                        <option value="Moderate">Moderate</option>
+                        <option value="Minor">Minor</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <!-- Alert Cards -->
+            <div id="alerts-list">
+
+                <!-- Alert cards generated by JavaScript -->
+
+            </div>
+
+        </section>
+
+        <!-- Safety Tips -->
+        <section class="current-conditions">
+
+            <div class="current-condition-title">
+                <span class="heading-icon">🛡️</span>
+                <h3>Weather Safety Tips</h3>
+            </div>
+
+            <p>Learn how to stay safe before, during and after extreme weather.</p>
+
+            <!-- Safety Tabs -->
+            <div id="tip-tabs" role="tablist">
+
+                <!-- Tabs generated by JavaScript -->
+
+            </div>
+
+            <!-- Safety Information -->
+            <div id="tip-panel" role="tabpanel">
+
+                <!-- Selected safety tips generated by JavaScript -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+        <scrip src="/js"></scrip>
 
         <footer>
             <p>&copy; 2026 WeatherGuard. All rights reserved.</p>
@@ -76,4 +170,4 @@
     </body>
 
     </html>
-
+</DOCTYPE>
