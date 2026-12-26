@@ -1,12 +1,15 @@
 *{
     box-sizing: border-box;
 }
-body{
+body {
     font-family: "Space Grotesk", sans-serif;
     min-height: 100vh;
-    background: #0b1628;
+    background:
+        linear-gradient(rgba(5, 15, 30, 0.65), rgba(5, 15, 30, 0.75)),
+        url("./Sunlit Mountain Lake Under Storm Clouds-1.png") center / cover no-repeat fixed;
     color: #ffffff;
     margin: 0;
+   
 }
 button, input {
   font: inherit;
@@ -31,11 +34,13 @@ footer {
 }
 nav{
     width: 90vw;
+    max-width: 1200px;
     margin: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px;
+    padding: 10px 0;
+    box-sizing: border-box;
 }
 nav a{
     text-decoration: none;
@@ -135,7 +140,7 @@ nav .notifications{
     padding: 5px 6px 5px 15px;
     border-radius: 10px;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
-    background: #19212a;
+   background: rgba(25, 33, 42, 0.94);
     padding: 20px;
 }
 .current-condition-title{
@@ -146,6 +151,14 @@ nav .notifications{
 .current-condition-title h3{
     font-weight: 400;
     font-size: 15px;
+}
+.alert-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
 }
 .heading-icon {
   font-size: 17px;
@@ -245,8 +258,9 @@ nav .notifications{
 /* alert cards */
 
 #alerts-list {
+
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
     gap: 15px;
 }
 
@@ -485,12 +499,45 @@ nav .notifications{
     text-decoration: underline;
 }
 
-
-
-
-
-
-
-
-
 /* do the responsive here */
+
+
+
+
+/* mobile Responsive  */
+
+@media (max-width: 768px) {
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    nav .notifications {
+        margin-left: auto;
+        display: flex;
+        justify-content: flex-end;
+        gap: 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+
+    .weather-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .tip-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-section .search-bar {
+        width: 100%;
+    }
+
+    .hero-section p {
+        text-align: center;
+    }
+}
