@@ -133,4 +133,60 @@ nav .notifications{
 }
 
 
-/* Responsive */
+/* Responsive *//* Responsive Design */
+
+@media (max-width: 768px) {
+    nav {
+        width: 94vw;
+        justify-content: space-between;
+    }
+
+    nav .notifications {
+        margin-left: auto;
+        justify-content: flex-end;
+        gap: 15px;
+    }
+
+    .teams {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-container {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .about-heading h1 {
+        font-size: 30px;
+    }
+
+    .team-card {
+        padding: 22px;
+    }
+
+    footer {
+        position: static;
+        width: 100%;
+        padding: 20px 0;
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 520px) {
+    .teams {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .about-heading h1 {
+        font-size: 26px;
+    }
+
+    .about-heading p {
+        font-size: 15px;
+    }
+
+    .team-card h2 {
+        font-size: 19px;
+    }
+}
