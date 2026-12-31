@@ -15,16 +15,18 @@ async function getData (){
 
    if (!response.ok ){
     alert("City not find")
-    return
+
+     return
    }
-   console.log(response.status, response.ok);
+
    const data = await response.json()
 
-   if (data.location.name !== City){
-    alert("city not find. please enter aa valid city")
 
-        return
-   }
+if (data.location.name.trim().toLowerCase() !== City.trim().toLowerCase()) {
+    alert("City not found. Please enter a valid city.");
+    return;
+}
+
    const temperature = data.current.temp_c;
    const condition = data.current.condition.text
    const humidity = data.current.humidity
@@ -32,10 +34,10 @@ async function getData (){
 
 
 
-document.getElementById("Temperature").innerText = `Temperature ${temperature}℃`;
-document.getElementById("humidity").innerText = `Humidity ${humidity}%`;
-document.getElementById("windSpeed").innerText = `Wind Speed ${wind_kph} km/h`;
-document.getElementById("Condition").innerText = `Condition ${condition}`;
+document.getElementById("Temperature").innerText =`${temperature}℃`;
+document.getElementById("humidity").innerText = `${humidity}%`;
+document.getElementById("windSpeed").innerText = `${wind_kph} km/h`;
+document.getElementById("Condition").innerText = ` ${condition}`;
 
 
 } catch (error){
