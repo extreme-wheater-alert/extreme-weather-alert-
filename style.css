@@ -24,14 +24,14 @@ header{
     margin-bottom: 20px; 
 }
 footer {
-    position: static;
-    width: 100%;
-    padding: 20px;
-    margin-top: 40px;
-    border-top: 1px solid rgba(255, 255, 255, 0.13);
-    color: #a9b6c8;
-    font-size: 13px;
-}
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        padding: 20px;
+        margin-top: 40px;
+        text-align: center;
+    }
 nav{
     width: 90vw;
     max-width: 1200px;
@@ -169,7 +169,7 @@ nav .notifications{
 
 .weather-summary{
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);   
     gap: 10px;
 }
 .weather-card{
@@ -186,6 +186,7 @@ nav .notifications{
     font-size: 30px;
     line-height: 1.25;
 }
+
 
 /* alerts */
 
